@@ -1,7 +1,7 @@
 {
   "name": "My Thai Massage Booking",
   "short_name": "MyThai Book",
-  "start_url": "MyThaiAppointment",
+  "start_url": "/MyThaiAppointment/",
   "display": "standalone",
   "background_color": "#f4f4f4",
   "theme_color": "#2c3e50",
